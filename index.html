@@ -1,10 +1,10 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
-<title>CMB El Coco · 5–11 nov</title>
+<title>CMB El Coco · 19–25 nov</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap">
 <style>
-/* Layout: informe clínico en una columna; totales, conjuntos, mejor/peor, acciones */
+/* Layout: informe clínico en una columna; totales, conjuntos, mejor/bajo rendimiento, acciones */
 :root{
   --bg:#f5f8f8; --surface:#ffffff; --ink:#10282c; --muted:#5b7276; --line:#dbe5e6;
   --accent:#0f7c7a; --accent-soft:#d6eeec;
@@ -41,7 +41,6 @@ section{display:flex;flex-direction:column;gap:14px}
 .d{font-family:var(--f-num);font-size:.8rem;font-weight:600;padding:1px 6px;border-radius:4px;white-space:nowrap}
 .good{color:var(--good);background:var(--good-bg)}.bad{color:var(--bad);background:var(--bad-bg)}.flat{color:var(--muted);background:var(--line)}
 .note{background:var(--accent-soft);border-radius:10px;padding:14px 18px;font-size:.92rem}
-.note.crit{background:var(--bad-bg)}
 .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 @media (max-width:760px){.cols{grid-template-columns:1fr}}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;min-width:0}
@@ -65,6 +64,7 @@ tbody tr:last-child td{border-bottom:0}
 td.name{font-weight:600}
 tr.b td{background:color-mix(in srgb,var(--good-bg) 55%,transparent)}
 tr.w td{background:color-mix(in srgb,var(--bad-bg) 55%,transparent)}
+tr.off td{color:var(--muted)}
 .share{display:flex;height:12px;border-radius:6px;overflow:hidden;background:var(--line)}
 .share i{display:block;height:100%}
 .sharegrid{display:grid;grid-template-columns:110px minmax(0,1fr);gap:8px 12px;align-items:center;font-size:.85rem}
@@ -84,20 +84,20 @@ footer{color:var(--muted);font-size:.8rem;border-top:1px solid var(--line);paddi
   <span class="eyebrow">Centros Médicos Bonanza El Coco · Meta Ads · Conversaciones de WhatsApp</span>
   <h1>Rendimiento semanal de El Coco</h1>
   <div class="meta">
-    <span>Últimos 7 días: <b>5–11 nov 2026</b></span>
-    <span>vs. 29 oct – 4 nov 2026</span>
+    <span>Últimos 7 días: <b>19–25 nov 2026</b></span>
+    <span>vs. 12–18 nov 2026</span>
     <span>Conjuntos ElCoco dentro de CentrosMedicosBonanza_Engagement-Whatsapp_AlwaysOn</span>
   </div>
 </header>
 
 <section aria-label="Totales">
   <div class="kpis">
-    <div class="kpi"><span class="lbl">Conversaciones iniciadas</span><span class="val">43</span><span class="cmp">vs 41 · <span class="d flat">+4,9%</span></span></div>
-    <div class="kpi"><span class="lbl">Costo por conversación</span><span class="val">$2,47</span><span class="cmp">vs $1,71 · <span class="d bad">+44,3%</span></span></div>
-    <div class="kpi"><span class="lbl">Monto gastado</span><span class="val">$106,21</span><span class="cmp">vs $70,18 · <span class="d flat">+51,3%</span></span></div>
-    <div class="kpi"><span class="lbl">Alcance</span><span class="val">22.708</span><span class="cmp">vs 15.475 · <span class="d flat">+46,7%</span></span></div>
+    <div class="kpi"><span class="lbl">Conversaciones iniciadas</span><span class="val">30</span><span class="cmp">vs 34 · <span class="d bad">−11,8%</span></span></div>
+    <div class="kpi"><span class="lbl">Costo por conversación</span><span class="val">$2,40</span><span class="cmp">vs $2,27 · <span class="d bad">+5,6%</span></span></div>
+    <div class="kpi"><span class="lbl">Monto gastado</span><span class="val">$71,93</span><span class="cmp">vs $77,22 · <span class="d flat">−6,9%</span></span></div>
+    <div class="kpi"><span class="lbl">Servicios con gasto</span><span class="val">3</span><span class="cmp">vs 4 · <span class="d flat">Gastro sin gasto</span></span></div>
   </div>
-  <div class="note crit"><b>Se gastó 51% más para obtener solo 2 conversaciones más.</b> Casi todo el gasto adicional se fue a Feria Ultrasonidos y Feria Gastroenterología, que se encarecieron. Odontología y Ginecología se mantuvieron estables.</div>
+  <div class="note"><b>Toda la caída viene de Feria Ultrasonidos.</b> Con casi el mismo gasto pasó de 16 a 8 conversaciones y su costo subió a <b class="num">$4,90</b>. Feria Odontología y Consulta Ginecología mejoraron en volumen y en costo. Feria Gastroenterología ya no tuvo gasto esta semana.</div>
 </section>
 
 <section aria-label="Conjuntos">
@@ -106,10 +106,10 @@ footer{color:var(--muted);font-size:.8rem;border-top:1px solid var(--line);paddi
   <table>
     <thead><tr><th>Conjunto</th><th>Conv.</th><th>Cambio</th><th>Costo / conv.</th><th>Cambio</th><th>Gasto</th><th>Presup. diario</th></tr></thead>
     <tbody class="num">
-      <tr class="b"><td class="name">Feria Odontología</td><td>17 <small class="prev">/ 18</small></td><td><span class="d flat">−5,6%</span></td><td>$1,16 <small class="prev">/ $1,17</small></td><td><span class="d flat">−0,2%</span></td><td>$19,79 <small class="prev">/ $21,00</small></td><td>$3</td></tr>
-      <tr><td class="name">Feria Ultrasonidos</td><td>16 <small class="prev">/ 12</small></td><td><span class="d good">+33,3%</span></td><td>$3,11 <small class="prev">/ $2,03</small></td><td><span class="d bad">+53,4%</span></td><td>$49,79 <small class="prev">/ $24,34</small></td><td>$6</td></tr>
-      <tr><td class="name">Consulta Ginecología</td><td>7 <small class="prev">/ 7</small></td><td><span class="d flat">0%</span></td><td>$1,88 <small class="prev">/ $1,90</small></td><td><span class="d flat">−1,2%</span></td><td>$13,15 <small class="prev">/ $13,31</small></td><td>$2</td></tr>
-      <tr class="w"><td class="name">Feria Gastroenterología</td><td>3 <small class="prev">/ 4</small></td><td><span class="d bad">−25,0%</span></td><td>$7,83 <small class="prev">/ $2,88</small></td><td><span class="d bad">+171,5%</span></td><td>$23,48 <small class="prev">/ $11,53</small></td><td>$3</td></tr>
+      <tr class="b"><td class="name">Feria Odontología</td><td>14 <small class="prev">/ 12</small></td><td><span class="d good">+16,7%</span></td><td>$1,40 <small class="prev">/ $1,76</small></td><td><span class="d good">−20,1%</span></td><td>$19,65 <small class="prev">/ $21,08</small></td><td>$3</td></tr>
+      <tr class="w"><td class="name">Feria Ultrasonidos</td><td>8 <small class="prev">/ 16</small></td><td><span class="d bad">−50,0%</span></td><td>$4,90 <small class="prev">/ $2,50</small></td><td><span class="d bad">+96,3%</span></td><td>$39,19 <small class="prev">/ $39,92</small></td><td>$6</td></tr>
+      <tr><td class="name">Consulta Ginecología</td><td>8 <small class="prev">/ 6</small></td><td><span class="d good">+33,3%</span></td><td>$1,64 <small class="prev">/ $2,43</small></td><td><span class="d good">−32,7%</span></td><td>$13,09 <small class="prev">/ $14,58</small></td><td>$2</td></tr>
+      <tr class="off"><td class="name">Feria Gastroenterología</td><td>0 <small class="prev">/ 0</small></td><td><span class="d flat">—</span></td><td>— <small class="prev">/ —</small></td><td><span class="d flat">—</span></td><td>$0,00 <small class="prev">/ $1,64</small></td><td>inactivo</td></tr>
     </tbody>
   </table>
   </div>
@@ -117,28 +117,27 @@ footer{color:var(--muted);font-size:.8rem;border-top:1px solid var(--line);paddi
     <span><i class="sw" style="background:var(--good)"></i>Odontología</span>
     <span><i class="sw" style="background:var(--accent)"></i>Ultrasonidos</span>
     <span><i class="sw" style="background:var(--warn)"></i>Ginecología</span>
-    <span><i class="sw" style="background:var(--bad)"></i>Gastroenterología</span>
   </div>
   <div class="sharegrid">
-    <span>Gasto</span><div class="share"><i style="width:18.6%;background:var(--good)"></i><i style="width:46.9%;background:var(--accent)"></i><i style="width:12.4%;background:var(--warn)"></i><i style="width:22.1%;background:var(--bad)"></i></div>
-    <span>Conversaciones</span><div class="share"><i style="width:39.5%;background:var(--good)"></i><i style="width:37.2%;background:var(--accent)"></i><i style="width:16.3%;background:var(--warn)"></i><i style="width:7%;background:var(--bad)"></i></div>
+    <span>Gasto</span><div class="share"><i style="width:27.3%;background:var(--good)"></i><i style="width:54.5%;background:var(--accent)"></i><i style="width:18.2%;background:var(--warn)"></i></div>
+    <span>Conversaciones</span><div class="share"><i style="width:46.7%;background:var(--good)"></i><i style="width:26.7%;background:var(--accent)"></i><i style="width:26.6%;background:var(--warn)"></i></div>
   </div>
 </section>
 
-<section aria-label="Mejor y peor">
-  <h2>Mejor y peor conjunto</h2>
+<section aria-label="Mejor y bajo rendimiento">
+  <h2>Mejor conjunto y bajo rendimiento</h2>
   <div class="cols">
     <div class="card best">
       <span class="tag">Mejor</span>
       <strong>Feria Odontología</strong>
-      <div class="stats"><div><span>Conv.</span><span>17</span></div><div><span>Costo</span><span>$1,16</span></div><div><span>Gasto</span><span>$19,79</span></div></div>
-      <p>Con 19% del gasto genera 40% de las conversaciones. Su costo es estable desde octubre (entre $1,16 y $1,32) y gasta todo su presupuesto de $3 diarios.</p>
+      <div class="stats"><div><span>Conv.</span><span>14</span></div><div><span>Costo</span><span>$1,40</span></div><div><span>Gasto</span><span>$19,65</span></div></div>
+      <p>Con 27% del gasto genera 47% de las conversaciones. Sumó 2 conversaciones y bajó su costo 20%, con $3 diarios.</p>
     </div>
     <div class="card worst">
-      <span class="tag">Peor</span>
-      <strong>Feria Gastroenterología</strong>
-      <div class="stats"><div><span>Conv.</span><span>3</span></div><div><span>Costo</span><span>$7,83</span></div><div><span>Gasto</span><span>$23,48</span></div></div>
-      <p>Se lleva 22% del gasto para 7% de las conversaciones. Es la tercera revisión seguida en la que sale como el conjunto más caro de El Coco.</p>
+      <span class="tag">Bajo rendimiento · más de $3</span>
+      <strong>Feria Ultrasonidos</strong>
+      <div class="stats"><div><span>Conv.</span><span>8</span></div><div><span>Costo</span><span>$4,90</span></div><div><span>Gasto</span><span>$39,19</span></div></div>
+      <p>Se lleva 54% del gasto para 27% de las conversaciones. Su costo casi se duplicó ($2,50 → $4,90) con el mismo presupuesto.</p>
     </div>
   </div>
 </section>
@@ -146,13 +145,13 @@ footer{color:var(--muted);font-size:.8rem;border-top:1px solid var(--line);paddi
 <section aria-label="Acciones">
   <h2>Acciones recomendadas</h2>
   <ul class="alerts">
-    <li class="crit"><b>Pausar Feria Gastroenterología</b> y pasar sus $3 diarios a Feria Odontología.</li>
-    <li><b>Revisar Feria Ultrasonidos.</b> Duplicó su gasto y su costo subió 53%: las 4 conversaciones extra costaron unos $6,36 cada una. Confirmar que la oferta de la feria siga vigente o actualizar el anuncio.</li>
-    <li class="ok"><b>Mantener Odontología y Ginecología.</b> Los dos repiten costo semana a semana; Odontología es el primero para recibir más presupuesto.</li>
+    <li class="crit"><b>Revisar Feria Ultrasonidos.</b> Es el único conjunto de El Coco por encima de $3. Actualizar el anuncio o la oferta de la feria; si no mejora, bajar sus $6 diarios y mover parte a Odontología.</li>
+    <li class="ok"><b>Dar más presupuesto a Feria Odontología.</b> Es el más eficiente ($1,40) y el que más conversaciones aporta con el presupuesto más chico después de Ginecología.</li>
+    <li class="ok"><b>Mantener Consulta Ginecología.</b> Mejoró 33% en conversaciones y bajó a $1,64 con $2 diarios.</li>
   </ul>
 </section>
 
-<footer>Fuente: Administrador de anuncios de Meta, informe GrupoBonanza_Seguimiento, consultado el 12 nov 2026. Volúmenes pequeños: pocas conversaciones mueven mucho los porcentajes. Ventana de atribución predeterminada.</footer>
+<footer>Fuente: Administrador de anuncios de Meta, informe GrupoBonanza_Seguimiento, consultado el 26 nov 2026, con filtro de conjunto "contiene ElCoco". Odontología, Ultrasonidos y Ginecología tienen además un conjunto duplicado inactivo con el mismo nombre que solo gastó la semana anterior; la comparación suma ambos conjuntos por servicio. Feria Gastroenterología solo gastó $1,64 la semana anterior y nada esta semana. Volúmenes pequeños: pocas conversaciones mueven mucho los porcentajes. Ventana de atribución predeterminada.</footer>
 </div>
 
 </body></html>
